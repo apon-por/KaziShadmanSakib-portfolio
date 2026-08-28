@@ -151,9 +151,7 @@ function App() {
 
           </div>
 
-          <div className="floating-tag">
-            ICT · 2024
-          </div>
+          
 
         </div>
 
